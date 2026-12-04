@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111216">
-  <meta name="description" content="Uči kroz igru i praksu: istraži operacijske sustave uz zljixOS, sigurnost uz SISgame te Arduino i ESP32 u virtualnom laboratoriju Labos.">
+  <meta name="description" content="Uči kroz igru i praksu: istraži operacijske sustave uz zljixOS, sigurnost uz SISgame, Arduino i ESP32 uz Labos te industrijsku automatizaciju uz PLC simulator.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="zljix · Znanje prelazi na novu razinu">
-  <meta property="og:description" content="Dvije edukativne igre i virtualni laboratorij. Odaberi zljixOS, SISgame ili Labos i uči kroz igru i praksu.">
+  <meta property="og:description" content="Četiri edukativne aplikacije: zljixOS, SISgame, Labos i PLC simulator. Uči kroz igru i praksu.">
   <meta property="og:url" content="https://zljix.github.io/">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>zljix · Uči kroz igru i praksu</title>
   <link rel="canonical" href="https://zljix.github.io/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/portal.css?v=20261119-labos">
+  <link rel="stylesheet" href="/portal.css?v=20261204-plc048">
   <script src="/portal.js" defer></script>
 </head>
 <body>
@@ -29,10 +29,10 @@
     <main>
       <section class="hero" aria-labelledby="hero-title">
         <div><p class="eyebrow">Tvoja interaktivna učionica</p><h1 id="hero-title">Znanje prelazi<br>na <em>novu razinu.</em></h1></div>
-        <div class="intro"><p>Istraži kako računala rade, kako ih zaštititi i kako programirati Arduino i ESP32 — kroz pokuse, izazove i igru.</p><a class="intro-link" href="#igre">Odaberi što želiš istražiti</a></div>
+        <div class="intro"><p>Istraži kako računala rade, kako ih zaštititi te kako programirati Arduino, ESP32 i PLC — kroz pokuse, izazove i igru.</p><a class="intro-link" href="#igre">Odaberi što želiš istražiti</a></div>
       </section>
       <section id="igre" aria-labelledby="games-title">
-        <div class="section-heading"><h2 id="games-title">Odaberi aplikaciju</h2><span>2 igre i virtualni laboratorij</span></div>
+        <div class="section-heading"><h2 id="games-title">Odaberi aplikaciju</h2><span>4 edukativne aplikacije</span></div>
         <div class="games">
           <article class="game" aria-labelledby="os-title">
             <div class="art art-os" aria-hidden="true">
@@ -72,7 +72,7 @@
           </article>
           <article class="game game-labos" aria-labelledby="labos-title">
             <div class="art art-labos" aria-hidden="true">
-              <span class="art-label">BUILD & EXPERIMENT</span><span class="art-number">LAB</span>
+              <span class="art-label">BUILD & EXPERIMENT</span><span class="art-number">03 / LAB</span>
               <svg class="labos-visual" viewBox="0 0 360 220" fill="none">
                 <path d="M68 76h26v28h26M68 145h36v-25h16m120-16h30V76h22m-52 44h20v42h32" stroke="#7ec5e9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
                 <rect x="112" y="55" width="136" height="122" rx="14" fill="#254958" stroke="#91cbe7" stroke-width="2"/>
@@ -95,10 +95,63 @@
               <a class="play" href="/labos/" aria-label="Otvori Labos"><span>Otvori Labos</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
             </div>
           </article>
+          <article class="game game-plc" aria-labelledby="plc-title">
+            <div class="art art-plc" aria-hidden="true">
+              <span class="art-label">CONTROL & AUTOMATE</span><span class="art-number">04 / PLC</span>
+              <svg class="plc-visual" viewBox="0 0 360 200" fill="none">
+                <rect x="22" y="8" width="316" height="184" rx="12" fill="#292a29" stroke="#bca987" stroke-width="1.5"/>
+                <rect x="29" y="15" width="302" height="170" rx="8" fill="#41413c" stroke="#68655b"/>
+                <g font-family="Consolas, monospace" font-size="8" fill="#f2deb4">
+                  <text x="40" y="29" font-weight="bold" letter-spacing="1">PLC-700 R5</text>
+                  <text x="320" y="29" text-anchor="end">DIDAKTIČKI PANEL</text>
+                </g>
+                <!-- CPU and HMI are stylised, not product photographs or a wiring plan. -->
+                <rect x="39" y="38" width="129" height="73" rx="4" fill="#aeb5b4" stroke="#d5d9d4"/>
+                <rect x="44" y="43" width="119" height="13" rx="2" fill="#737d7d"/>
+                <path d="M50 46v7m9-7v7m9-7v7m9-7v7m9-7v7m9-7v7m9-7v7m9-7v7m9-7v7m9-7v7m9-7v7m9-7v7" stroke="#3b4647" stroke-width="2"/>
+                <rect x="45" y="60" width="85" height="28" rx="2" fill="#374647"/>
+                <text x="51" y="72" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#f0f3f0">S7-1200</text>
+                <text x="51" y="82" font-family="Consolas, monospace" font-size="7" fill="#c5ddd2">G2 · 1212C</text>
+                <circle cx="145" cy="66" r="3" fill="#b9e6c9"/><circle cx="155" cy="66" r="3" fill="#5b6462"/>
+                <path d="M137 76h22m-22 5h22m-22 5h22" stroke="#667372" stroke-width="1.5"/>
+                <rect x="44" y="94" width="119" height="12" rx="2" fill="#737d7d"/>
+                <path d="M50 97v6m9-6v6m9-6v6m9-6v6m9-6v6m9-6v6m9-6v6m9-6v6m9-6v6m9-6v6m9-6v6m9-6v6" stroke="#3b4647" stroke-width="2"/>
+                <rect x="179" y="38" width="142" height="73" rx="5" fill="#aeb5b4" stroke="#d5d9d4"/>
+                <rect x="186" y="45" width="128" height="50" rx="2" fill="#182426" stroke="#596568"/>
+                <path d="M196 58h25m-25 7h17m-17 7h25" stroke="#314345" stroke-width="1.5"/>
+                <text x="251" y="77" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#adc8c7">HMI</text>
+                <text x="250" y="105" text-anchor="middle" font-family="Consolas, monospace" font-size="8" font-weight="bold" fill="#303b3c">MTP700</text>
+                <rect x="39" y="118" width="129" height="57" rx="5" fill="#333633" stroke="#817c6c"/>
+                <g fill="#d5bb82" stroke="#202421" stroke-width="1.5">
+                  <circle cx="52" cy="130" r="3.5"/><circle cx="65" cy="130" r="3.5"/><circle cx="78" cy="130" r="3.5"/><circle cx="91" cy="130" r="3.5"/><circle cx="104" cy="130" r="3.5"/><circle cx="117" cy="130" r="3.5"/><circle cx="130" cy="130" r="3.5"/><circle cx="143" cy="130" r="3.5"/><circle cx="156" cy="130" r="3.5"/>
+                </g>
+                <g stroke="#202421" stroke-width="2">
+                  <circle cx="62" cy="150" r="9" fill="#79ac8e"/><circle cx="93" cy="150" r="9" fill="#be7770"/><circle cx="124" cy="150" r="9" fill="#dbc17f"/><circle cx="151" cy="150" r="6" fill="#8eb9ca"/>
+                </g>
+                <g font-family="Consolas, monospace" font-size="7" fill="#e9ddc7" text-anchor="middle"><text x="62" y="168">START</text><text x="93" y="168">STOP</text><text x="124" y="168">H1</text><text x="151" y="168">H2</text></g>
+                <rect x="179" y="118" width="142" height="57" rx="5" fill="#333633" stroke="#817c6c"/>
+                <g stroke="#e1c98e" stroke-width="1.3" stroke-linecap="round">
+                  <path d="M199 151a16 16 0 1 1 22 0M279 151a16 16 0 1 1 22 0"/>
+                  <path d="M196 144l-4 1m5-12-3-3m16-2v-4m13 9 3-3m-2 14 4 1M276 144l-4 1m5-12-3-3m16-2v-4m13 9 3-3m-2 14 4 1"/>
+                </g>
+                <circle cx="210" cy="144" r="11" fill="#222725" stroke="#a9aaa0"/><circle cx="290" cy="144" r="11" fill="#222725" stroke="#a9aaa0"/>
+                <path d="M210 144l5-7m75 7-5-7" stroke="#e4ca94" stroke-width="2" stroke-linecap="round"/>
+                <rect x="243" y="129" width="14" height="23" rx="3" fill="#77796e" stroke="#c6c7b9"/><path d="M250 145v-10" stroke="#e9e9df" stroke-width="4" stroke-linecap="round"/>
+                <g font-family="Consolas, monospace" font-size="7.5" fill="#f2deb4" text-anchor="middle"><text x="210" y="165">AI0</text><text x="250" y="165">S0</text><text x="290" y="165">AI1</text></g>
+              </svg>
+            </div>
+            <div class="game-content">
+              <p class="category">Industrijska automatizacija</p><div class="game-title"><h3 id="plc-title">PLC simulator</h3><span class="game-index">v0.48</span></div>
+              <p class="description">Programiraj u LAD-u i FBD-u, ožiči virtualni PLC panel i istraži digitalne i analogne ulaze uz HMI, senzore i praktične pokuse.</p>
+              <p class="integration-note">TIA Portal / PLCSIM Advanced: eksperimentalno povezivanje; Siemensova integracija nije testirana.</p>
+              <ul class="tags" aria-label="Teme PLC simulatora"><li>LAD</li><li>FBD</li><li>S7-1200 G2</li><li>HMI</li></ul>
+              <a class="play" href="/plcsimulator/" aria-label="Otvori PLC simulator"><span>Otvori PLC simulator</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </article>
         </div>
       </section>
       <section class="notes" aria-label="Učenje kroz igru i praksu">
-        <div class="note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 21h8m-4-4v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><div><h3>Otvori i istražuj</h3><p>Pokreni igru ili otvori laboratorij<br>izravno u pregledniku.</p></div></div>
+        <div class="note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 21h8m-4-4v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><div><h3>Otvori i istražuj</h3><p>Pokreni igru, laboratorij ili simulator<br>izravno u pregledniku.</p></div></div>
         <div class="note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 8h8m-8 4h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><div><h3>Na hrvatskom, od prvog koraka</h3><p>Upute, objašnjenja i zadatci<br>prate te kroz svaku misiju.</p></div></div>
         <div class="note"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 2.8 5.7L21 9.6l-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><div><h3>Tvoj tempo, tvoj napredak</h3><p>Istražuj, ponovi i pokušaj ponovno.<br>Svaki izazov je prilika za učenje.</p></div></div>
       </section>
